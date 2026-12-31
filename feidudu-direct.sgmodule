@@ -1,0 +1,23 @@
+#!name=肥嘟嘟直连优化
+#!desc=PandaTv片源与抖音接口直连，避免绕代理节点加载慢。2026-12-31
+#!author=肥嘟嘟左卫门
+
+[Rule]
+# PandaTv 内置片源（采集站域名走直连）
+DOMAIN-KEYWORD,zyapi,DIRECT
+DOMAIN-KEYWORD,caiji,DIRECT
+DOMAIN-KEYWORD,zycdn,DIRECT
+DOMAIN-SUFFIX,ikanpp.com,DIRECT
+DOMAIN-SUFFIX,modujx17.com,DIRECT
+DOMAIN-SUFFIX,maowushi.com,DIRECT
+DOMAIN-SUFFIX,hongniuzy2.com,DIRECT
+DOMAIN-SUFFIX,kkzycdn.com,DIRECT
+DOMAIN-SUFFIX,360zy.com,DIRECT
+# 抖音接口直连（评论区加载慢）
+DOMAIN-SUFFIX,douyin.com,DIRECT
+DOMAIN-SUFFIX,amemv.com,DIRECT
+DOMAIN-SUFFIX,snssdk.com,DIRECT
+DOMAIN-SUFFIX,bytecdn.cn,DIRECT
+DOMAIN-SUFFIX,bytedance.com,DIRECT
+DOMAIN-SUFFIX,zijieapi.com,DIRECT
+DOMAIN-SUFFIX,ixigua.com,DIRECT
